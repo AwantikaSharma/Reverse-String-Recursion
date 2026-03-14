@@ -1,0 +1,8 @@
+D:\Dotnet\Practice\RecursionReverseString\RecursionReverseString\bin\Debug\RecursionReverseString.exe.config
+D:\Dotnet\Practice\RecursionReverseString\RecursionReverseString\bin\Debug\RecursionReverseString.exe
+D:\Dotnet\Practice\RecursionReverseString\RecursionReverseString\bin\Debug\RecursionReverseString.pdb
+D:\Dotnet\Practice\RecursionReverseString\RecursionReverseString\obj\Debug\RecursionReverseString.csproj.AssemblyReference.cache
+D:\Dotnet\Practice\RecursionReverseString\RecursionReverseString\obj\Debug\RecursionReverseString.csproj.CoreCompileInputs.cache
+D:\Dotnet\Practice\RecursionReverseString\RecursionReverseString\obj\Debug\RecursionReverseString.exe
+D:\Dotnet\Practice\RecursionReverseString\RecursionReverseString\obj\Debug\RecursionReverseString.pdb
+D:\Dotnet\Practice\RecursionReverseString\RecursionReverseString\obj\Debug\RecursionReverseString.exe.config
